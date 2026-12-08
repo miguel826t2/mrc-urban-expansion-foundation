@@ -1,0 +1,6 @@
+{
+	"Name": "Densidade Urbana",
+	"Author": "CityBuilder",
+	"Description": "Cidades compactas: armazens com slots x2 e capacidade por slot x10, casas x2, barracas x2, igrejas x4, +3 vagas por local de producao, arrecadacao de impostos x2, producao +60 pct, territorio -90 pct (compra e manutencao), comercio x4 por nivel, erario x3, felicidade +30 pct, estoques de producao x3, madeira/ferro/ouro/marmore/pedra/carvao x2, +3 vagas de decretos e privilegios, experiencia x3, imigracao x2, companhias x3 soldados, arvores 3x mais rapidas, inicio com 5000 moedas e 500 de materiais. Use em partida nova.",
+	"Version": "1.0.0"
+}

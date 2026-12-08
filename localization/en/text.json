@@ -1,0 +1,25 @@
+{
+	"EVENTS": {
+		"DENSIDADE_EVENTO_TITULO": "Densidade Urbana",
+		"DENSIDADE_EVENTO_DESC": "Aplica o bonus de arrecadacao do mod Densidade Urbana.",
+		"DENSIDADE_REGRA_IMPOSTOS": "Densidade Urbana: arrecadacao de impostos dobrada",
+		"DENSIDADE_REGRA_TERRITORIO": "Densidade Urbana: manutencao de territorio pela metade",
+		"DENSIDADE_REGRA_PRODUCAO": "Densidade Urbana: oficinas produzem 60 pct mais rapido",
+		"DENSIDADE_REGRA_COLETA": "Densidade Urbana: fazendas e coleta rendem 60 pct a mais",
+		"DENSIDADE_NORM_COLETA": "Normalizacao do Desafio: coleta e fazendas",
+		"DENSIDADE_NORM_CICLO": "Normalizacao do Desafio: ciclo de producao",
+		"DENSIDADE_NORM_TERRITORIO": "Normalizacao do Desafio: manutencao de territorio",
+		"DENSIDADE_NORM_IMPOSTO_RESIDENCIAL": "Normalizacao do Desafio: teto de impostos residenciais",
+		"DENSIDADE_NORM_COMERCIO": "Normalizacao do Desafio: comercio",
+		"DENSIDADE_NORM_EVENTO_INFLUENCIA": "Normalizacao do Desafio: influencia de eventos",
+		"DENSIDADE_NORM_EVENTO_RECURSOS": "Normalizacao do Desafio: recursos de eventos",
+		"DENSIDADE_NORM_MILITAR": "Normalizacao do Desafio: risco de missoes militares",
+		"DENSIDADE_NORM_REGENERACAO": "Normalizacao do Desafio: regeneracao de recursos naturais",
+		"DENSIDADE_NORM_MINERAIS": "Normalizacao do Desafio: pequenas jazidas ilimitadas",
+		"DENSIDADE_REGRA_TERRITORIO_90": "Densidade Urbana: manutencao de territorio -90 pct (total)",
+		"DENSIDADE_REGRA_FELICIDADE": "Densidade Urbana: felicidade +30 pct",
+		"DENSIDADE_REGRA_XP_TRABALHO": "Densidade Urbana: experiencia no trabalho x3",
+		"DENSIDADE_REGRA_XP_MILITAR": "Densidade Urbana: treino militar x3",
+		"DENSIDADE_REGRA_ARVORES": "Densidade Urbana: arvores crescem 3x mais rapido"
+	}
+}
